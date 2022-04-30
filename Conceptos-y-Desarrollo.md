@@ -1,6 +1,6 @@
 Para el desarrollo del proyecto se utilizó el lenguaje de programación C++ y la librería Qt para la creación de interfaces. Las técnicas de organización que se implementaron fueron Indexed Sequential Access Method (ISAM) y B+ Tree, a continuación se explicarán los conceptos de estas y como fueron desarrolladas.
 
-# Ténicas aplicadas
+# Técnicas aplicadas
 ## Indexed Sequential Access Method (ISAM)
 ISAM es una técnica de organización de archivos creada por IBM con la intención de disminuir el tiempo de acceso a la data. La data es manejada en forma de records de tamaño fijo y usualmente es mantenida de manera ordenada o parcialmente ordenada dentro de los archivos. Esta técnica está basada en la utilización de indices, los cuales almacenan punteros a los diferentes records existentes y pueden ser implementados de multiples formas, sin embargo en todos los casos se deben mantener ordenados con respecto a un campo elegido de la data. La caracteristica principal de ISAM es que mantiene un indice de un tamaño lo suficientemente pequeño como para poder ser utilizado en la memoria principal y realizar operaciones mucho más efectivas.
 
